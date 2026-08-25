@@ -1,6 +1,4 @@
 # Student-Performance-Analytics
-Data analytics project for analyzing student academic performance, trends, and key performance factors.
-
 ## Overview
 A data analytics project focused on analyzing student academic performance,
 identifying trends, and understanding factors associated with academic outcomes.
